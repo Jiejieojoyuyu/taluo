@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>塔罗牌预测</title>
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<div class="app">
+		<header>
+			<h1>塔罗牌预测</h1>
+			<p class="sub">输入你想预测的内容，抽一张牌，查看图片与详细牌义（正/逆位）。</p>
+		</header>
+		<main>
+			<div class="input-row">
+				<input id="question" type="text" placeholder="例如：我与TA的未来发展？" />
+				<button id="drawBtn">抽卡</button>
+			</div>
+			<div class="board">
+				<div class="card-area">
+					<div class="card-frame">
+						<img id="cardImg" alt="tarot" />
+					</div>
+				</div>
+				<div class="meaning">
+					<h2 id="cardTitle">—</h2>
+					<div class="ori">
+						<span id="orientation">—</span>
+					</div>
+					<div class="desc">
+						<p id="descText">请先抽卡。</p>
+					</div>
+				</div>
+			</div>
+		</main>
+		<footer>
+			<p>娱乐用途，仅供参考。</p>
+		</footer>
+	</div>
+	<script src="main.js"></script>
+</body>
+</html>
+
+
